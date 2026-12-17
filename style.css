@@ -75,7 +75,7 @@ opacity: 1;
     overflow-y: auto;
     overflow-x: auto;
     scroll-behavior: smooth;
-    gap: 25px;
+    gap: 0px;
     scrollbar-width: none;
     -ms-overflow-style: none;
     pointer-events: none; /* la gallery continua a funzionare */
@@ -93,7 +93,7 @@ opacity: 1;
     display: none;  }
 
 .gallery img {
-    height: 250px;
+    height: 450px;
     width: auto;
     object-fit: cover;
     cursor: pointer;
